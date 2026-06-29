@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3er121/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫經會解
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er121.xml
+hash: sha256:bbb87d6ed78bda2a1704f98e869aec813835c9aff4940760c28306a2545424b7
