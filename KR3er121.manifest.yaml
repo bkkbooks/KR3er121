@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3er121/v1
 canonical_location: https://kanripo.org/bkk/KR3er121/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 醫經會解
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3er121_001.yaml
     hash: sha256:bbb87d6ed78bda2a1704f98e869aec813835c9aff4940760c28306a2545424b7
 table_of_contents: []
-hash: sha256:692e8e6e7c8e8cd1fb6a1fc9fb9bf6f2935720bd791e59908117fa613e50e051
+hash: sha256:4304a476cbddff295bb30f5a34a08c58df8ec8fac770c758d31bfb260f792649
